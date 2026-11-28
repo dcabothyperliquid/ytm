@@ -1,1 +1,1 @@
-{"phase":"download","detail":"Scout: sirf audio download (match ka time dhoondhne ke liye)","vid":"6BLTIlMD9CE","title":"","cur":null,"total":null,"run_id":"46188722289","started":1795899294,"at":1795899319}
+{"phase":"error","detail":"yt-dlp failed (1): ERROR: [youtube] 6BLTIlMD9CE: Video unavailable. This content isn’t available.\n","vid":"6BLTIlMD9CE","title":"","cur":null,"total":null,"run_id":"46188722289","started":1795899294,"at":1795899345}
