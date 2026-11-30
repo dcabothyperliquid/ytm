@@ -1,1 +1,1 @@
-{"phase":"download","detail":"Scout: sirf audio download (match ka time dhoondhne ke liye)","vid":"bp5hvkhlObI","title":"","cur":null,"total":null,"run_id":"46348176469","started":1796009931,"at":1796010006}
+{"phase":"error","detail":"yt-dlp failed (1): ERROR: [youtube] bp5hvkhlObI: Requested format is not available. Use --list-formats for a list of available formats\n","vid":"bp5hvkhlObI","title":"","cur":null,"total":null,"run_id":"46348176469","started":1796009931,"at":1796010071}
