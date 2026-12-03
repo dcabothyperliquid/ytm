@@ -1,0 +1,13 @@
+::warning title=hl scout::scoreboard scout failed: could not convert string to float: 'N/A'
+[hl + 223s] scout: loading whisper base
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[hl + 225s] scout audio 39.6 min
+[0;93m2026-12-03 18:05:04.700824206 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[hl-review] live write retry: gh failed (1): gh: is at 6c65c647748ba7c2b120da07a54265d00c9acfd7 but expected 007bfd353e960696db7d04f3eb552aae73843a6d (HTTP 409)
+
+[hl-review] live write retry: gh failed (1): gh: is at 1e2ea609eb6726604f0203aa4b1a8885deae51c8 but expected cdc22bdf9db8a11af4560f9ec4ca150cd13bde87 (HTTP 409)
+
+[hl-review] live write retry: gh failed (1): gh: is at 99d4aae2448b348cfb8a3db0bcd84ac2c1e3a857 but expected 45f055d999593bea819a1611d0299cf8b3b9a4bc (HTTP 409)
+
+::notice title=hl::scout edO7hd3lX8k: incomplete | start None end 2315.0 | Match ka start/finish detect nahi hua — time khud daalo ya skip karo
+[hl + 677s] disk released (0 items), free 91.4 GB
