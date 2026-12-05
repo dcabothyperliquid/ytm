@@ -1,0 +1,98 @@
+{
+ "ts": 1796445726,
+ "oauth": true,
+ "streams": [
+  {
+   "id": "vHaGlkg3HEXaIRMack-fbQ1794978601055565",
+   "status": {
+    "streamStatus": "inactive",
+    "healthStatus": {
+     "status": "noData"
+    }
+   },
+   "res": "variable",
+   "fps": "variable"
+  },
+  {
+   "id": "vHaGlkg3HEXaIRMack-fbQ1794380143872906",
+   "status": {
+    "streamStatus": "active",
+    "healthStatus": {
+     "status": "bad",
+     "configurationIssues": [
+      {
+       "type": "videoIngestionStarved",
+       "severity": "error",
+       "reason": "Video output low",
+       "description": "YouTube is not receiving enough video to maintain smooth streaming. As such, viewers will experience buffering."
+      }
+     ]
+    }
+   },
+   "res": "variable",
+   "fps": "variable"
+  },
+  {
+   "id": "vHaGlkg3HEXaIRMack-fbQ1794046023904427",
+   "status": {
+    "streamStatus": "active",
+    "healthStatus": {
+     "status": "good"
+    }
+   },
+   "res": "variable",
+   "fps": "variable"
+  }
+ ],
+ "broadcasts": [
+  {
+   "id": "edO7hd3lX8k",
+   "title": "Live 🔴🏆 ICC RISING ROYALS vs ICC SAVAGE EMPIRE | L",
+   "life": "complete",
+   "privacy": "public",
+   "autoStart": true,
+   "boundStream": "vHaGlkg3HEXaIRMack-fbQ1794978601055565"
+  },
+  {
+   "id": "1Lfh-EbcqUM",
+   "title": "Live 🔴🏆 ICC RISING ROYALS vs ICC SAVAGE EMPIRE | L",
+   "life": "complete",
+   "privacy": "public",
+   "autoStart": true,
+   "boundStream": "vHaGlkg3HEXaIRMack-fbQ1794978601055565"
+  },
+  {
+   "id": "-c05j_mfvyA",
+   "title": "Live 🔴🏆 40+ MASTERS CUP 2026 | LML Sports",
+   "life": "complete",
+   "privacy": "public",
+   "autoStart": true,
+   "boundStream": "vHaGlkg3HEXaIRMack-fbQ1794380143872906"
+  },
+  {
+   "id": "jhgrYsBk2Hg",
+   "title": "Live 🔴🏆 DAMBAB PREMIER LEAGUE 2026 | LML Sports",
+   "life": "revoked",
+   "privacy": "public",
+   "autoStart": true,
+   "boundStream": "vHaGlkg3HEXaIRMack-fbQ1794046023904427"
+  },
+  {
+   "id": "q7ODd8mZ46o",
+   "title": "Live 🔴🏆 KHASDAR CHASHAK 2026 | LML Sports",
+   "life": "complete",
+   "privacy": "public",
+   "autoStart": true,
+   "boundStream": "vHaGlkg3HEXaIRMack-fbQ1794046023904427"
+  },
+  {
+   "id": "3exbpa528BM",
+   "title": "Live 🔴🏆 BISHNOI PREMIER LEAGUE 2026 | FINAL | LML ",
+   "life": "complete",
+   "privacy": "public",
+   "autoStart": true,
+   "boundStream": "vHaGlkg3HEXaIRMack-fbQ1794978601055565"
+  }
+ ],
+ "transitions": []
+}
