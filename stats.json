@@ -1,0 +1,93 @@
+{
+ "generated": 1796456313,
+ "generated_utc": "2026-12-05 07:38",
+ "oauth": true,
+ "channel": {
+  "id": "UCvHaGlkg3HEXaIRMack-fbQ",
+  "title": "Local Match Live",
+  "subscribers": 66,
+  "views": 23551,
+  "videos": 76
+ },
+ "last_28d": {
+  "error": 403,
+  "note": "{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project 366084356704 before or it is disabled. Enable it by visiting https://console.developers.google.com/ap"
+ },
+ "last_365d": {
+  "error": 403,
+  "note": "{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project 366084356704 before or it is disabled. Enable it by visiting https://console.developers.google.com/ap"
+ },
+ "bot": {
+  "status": "relaying",
+  "units_today": 1137,
+  "relay": "Dharmveer Chashak 2026 Shahapur || Day 2 || Nagarpanchayt Half",
+  "outcomes_last30": {
+   "interrupted": 12,
+   "ended": 10,
+   "failed": 7,
+   "stopped": 2
+  },
+  "recent": [
+   {
+    "title": "40+ Masters Cup 2026 || Organized by Turbhe 40 + || FINAL DA",
+    "outcome": "interrupted",
+    "note": "job chained",
+    "min": 98
+   },
+   {
+    "title": "DAY-2 || DAMBAB PREMIER LEAGUE 2026 || FATORDA GOA",
+    "outcome": "failed",
+    "note": "source not back in 900s",
+    "min": 16
+   },
+   {
+    "title": "DAY-2 || DAMBAB PREMIER LEAGUE 2026 || FATORDA GOA",
+    "outcome": "failed",
+    "note": "source not back in 900s",
+    "min": 16
+   },
+   {
+    "title": "DAY-2 || DAMBAB PREMIER LEAGUE 2026 || FATORDA GOA",
+    "outcome": "failed",
+    "note": "source not back in 900s",
+    "min": 15
+   },
+   {
+    "title": "DAY-2 || DAMBAB PREMIER LEAGUE 2026 || FATORDA GOA",
+    "outcome": "failed",
+    "note": "source not back in 900s",
+    "min": 16
+   },
+   {
+    "title": "DAY-2 || DAMBAB PREMIER LEAGUE 2026 || FATORDA GOA",
+    "outcome": "failed",
+    "note": "source not back in 900s",
+    "min": 16
+   },
+   {
+    "title": "DAY-2 || DAMBAB PREMIER LEAGUE 2026 || FATORDA GOA",
+    "outcome": "failed",
+    "note": "source not back in 900s",
+    "min": 15
+   },
+   {
+    "title": "DAY-2 || DAMBAB PREMIER LEAGUE 2026 || FATORDA GOA",
+    "outcome": "interrupted",
+    "note": "job ended, next run resumes",
+    "min": 114
+   },
+   {
+    "title": "Dharmveer Chashak 2026 Shahapur || Day 1",
+    "outcome": "failed",
+    "note": "source not back in 900s",
+    "min": 236
+   },
+   {
+    "title": "Dharmveer Chashak 2026 Shahapur || Day",
+    "outcome": "interrupted",
+    "note": "job ended, next run resumes",
+    "min": 186
+   }
+  ]
+ }
+}
