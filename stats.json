@@ -1,0 +1,93 @@
+{
+ "generated": 1796541941,
+ "generated_utc": "2026-12-06 07:25",
+ "oauth": true,
+ "channel": {
+  "id": "UCvHaGlkg3HEXaIRMack-fbQ",
+  "title": "Local Match Live",
+  "subscribers": 66,
+  "views": 23581,
+  "videos": 76
+ },
+ "last_28d": {
+  "error": 403,
+  "note": "{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project 366084356704 before or it is disabled. Enable it by visiting https://console.developers.google.com/ap"
+ },
+ "last_365d": {
+  "error": 403,
+  "note": "{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project 366084356704 before or it is disabled. Enable it by visiting https://console.developers.google.com/ap"
+ },
+ "bot": {
+  "status": "watching",
+  "units_today": 848,
+  "relay": null,
+  "outcomes_last30": {
+   "stopped": 2,
+   "ended": 8,
+   "interrupted": 13,
+   "failed": 93
+  },
+  "recent": [
+   {
+    "title": "Dharmveer Chashak 2026 Shahapur || Day 3 || Gramin Half",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] 6MAob1oJ_gs: No video formats found!; please report this issue on  https://github.com/yt-dlp/yt-",
+    "min": 0
+   },
+   {
+    "title": "Dharmveer Chashak 2026 Shahapur || Day 3 || Gramin Half",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] 6MAob1oJ_gs: No video formats found!; please report this issue on  https://github.com/yt-dlp/yt-",
+    "min": 0
+   },
+   {
+    "title": "TUEM PREMIER LEAGUE 2026 | FINAL DAY",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] X0D08iQtRjw: No video formats found!; please report this issue on  https://github.com/yt-dlp/yt-",
+    "min": 0
+   },
+   {
+    "title": "FINAL DAY | GAWALI PREMIER LEAGUE 2026",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] Ahk502LsiZ8: No video formats found!; please report this issue on  https://github.com/yt-dlp/yt-",
+    "min": 0
+   },
+   {
+    "title": "TUEM PREMIER LEAGUE 2026 | FINAL DAY",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] X0D08iQtRjw: No video formats found!; please report this issue on  https://github.com/yt-dlp/yt-",
+    "min": 0
+   },
+   {
+    "title": "DAY 2 || MPL || MEMORABLE PREMIER LEAGUE 2026 || SESAON 11 |",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] W0sWYzB2pK4: No video formats found!; please report this issue on  https://github.com/yt-dlp/yt-",
+    "min": 0
+   },
+   {
+    "title": "FINAL DAY | GAWALI PREMIER LEAGUE 2026",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] Ahk502LsiZ8: No video formats found!; please report this issue on  https://github.com/yt-dlp/yt-",
+    "min": 0
+   },
+   {
+    "title": "TUEM PREMIER LEAGUE 2026 | FINAL DAY",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] X0D08iQtRjw: No video formats found!; please report this issue on  https://github.com/yt-dlp/yt-",
+    "min": 0
+   },
+   {
+    "title": "DAY 2 || MPL || MEMORABLE PREMIER LEAGUE 2026 || SESAON 11 |",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] W0sWYzB2pK4: No video formats found!; please report this issue on  https://github.com/yt-dlp/yt-",
+    "min": 0
+   },
+   {
+    "title": "DAY 3 | WARDHA PREMIER LEAGUE 2026",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] 2hOS0GsQnT8: No video formats found!; please report this issue on  https://github.com/yt-dlp/yt-",
+    "min": 0
+   }
+  ]
+ }
+}
