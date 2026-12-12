@@ -1,0 +1,93 @@
+{
+ "generated": 1797042360,
+ "generated_utc": "2026-12-12 02:26",
+ "oauth": true,
+ "channel": {
+  "id": "UCvHaGlkg3HEXaIRMack-fbQ",
+  "title": "Local Match Live",
+  "subscribers": 66,
+  "views": 23824,
+  "videos": 76
+ },
+ "last_28d": {
+  "error": 403,
+  "note": "{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project 366084356704 before or it is disabled. Enable it by visiting https://console.developers.google.com/ap"
+ },
+ "last_365d": {
+  "error": 403,
+  "note": "{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project 366084356704 before or it is disabled. Enable it by visiting https://console.developers.google.com/ap"
+ },
+ "bot": {
+  "status": "watching",
+  "units_today": 278,
+  "relay": null,
+  "outcomes_last30": {
+   "stopped": 2,
+   "failed": 1009,
+   "interrupted": 13,
+   "ended": 8
+  },
+  "recent": [
+   {
+    "title": "CM Trophy 2.0 | DAY 1 | Part 2",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] F-9x7s4ZoEY: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookie",
+    "min": 0
+   },
+   {
+    "title": "DAY 5  | खासदार चषक २०२६ | शिवसेना युवासेना आयोजित मुर्बी खा",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] U7U6xFbu0wA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookie",
+    "min": 0
+   },
+   {
+    "title": "DAY 5  | खासदार चषक २०२६ | शिवसेना युवासेना आयोजित मुर्बी खा",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] U7U6xFbu0wA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookie",
+    "min": 0
+   },
+   {
+    "title": "DAY-1 || LALBAUG PREMIER LEAGUE-2026",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] kEOA7bMXqsI: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookie",
+    "min": 0
+   },
+   {
+    "title": "DAY-1 || LALBAUG PREMIER LEAGUE-2026",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] kEOA7bMXqsI: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookie",
+    "min": 0
+   },
+   {
+    "title": "CM Trophy 2.0 | DAY 1 | Part 2",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] F-9x7s4ZoEY: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookie",
+    "min": 0
+   },
+   {
+    "title": "DAY 5  | खासदार चषक २०२६ | शिवसेना युवासेना आयोजित मुर्बी खा",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] U7U6xFbu0wA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookie",
+    "min": 0
+   },
+   {
+    "title": "DAY 8 | WARDHA PREMIER LEAGUE 2026",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] av1rssSgvac: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookie",
+    "min": 0
+   },
+   {
+    "title": "DAY-1 || LALBAUG PREMIER LEAGUE-2026",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] kEOA7bMXqsI: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookie",
+    "min": 0
+   },
+   {
+    "title": "OPENING CEREMONY || LALBAUG PREMIER LEAGUE-2026",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] Z5j5ayM7QeU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookie",
+    "min": 0
+   }
+  ]
+ }
+}
