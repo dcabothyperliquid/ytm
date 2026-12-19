@@ -1,0 +1,93 @@
+{
+ "generated": 1797707198,
+ "generated_utc": "2026-12-19 19:06",
+ "oauth": true,
+ "channel": {
+  "id": "UCvHaGlkg3HEXaIRMack-fbQ",
+  "title": "Local Match Live",
+  "subscribers": 67,
+  "views": 23855,
+  "videos": 76
+ },
+ "last_28d": {
+  "error": 403,
+  "note": "{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project 366084356704 before or it is disabled. Enable it by visiting https://console.developers.google.com/ap"
+ },
+ "last_365d": {
+  "error": 403,
+  "note": "{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project 366084356704 before or it is disabled. Enable it by visiting https://console.developers.google.com/ap"
+ },
+ "bot": {
+  "status": "watching",
+  "units_today": 2657,
+  "relay": null,
+  "outcomes_last30": {
+   "interrupted": 13,
+   "stopped": 2,
+   "ended": 8,
+   "failed": 1778
+  },
+  "recent": [
+   {
+    "title": "All India Icon | Friends Cup 2026 | Narmadapuram | Day 5",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] T5wIyXhjZCY: This content isn’t available.",
+    "min": 0
+   },
+   {
+    "title": "All India Icon | Friends Cup 2026 | Narmadapuram | Day 5",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] T5wIyXhjZCY: This content isn’t available.",
+    "min": 0
+   },
+   {
+    "title": "All India Icon | Friends Cup 2026 | Narmadapuram | Day 5",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] T5wIyXhjZCY: This content isn’t available.",
+    "min": 0
+   },
+   {
+    "title": "All India Icon | Friends Cup 2026 | Narmadapuram | Day 5",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] T5wIyXhjZCY: This content isn’t available.",
+    "min": 0
+   },
+   {
+    "title": "All India Icon | Friends Cup 2026 | Narmadapuram | Day 5",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] T5wIyXhjZCY: Failed to extract any player response; please report this issue on  https://github.",
+    "min": 0
+   },
+   {
+    "title": "All India Icon | Friends Cup 2026 | Narmadapuram | Day 5",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] T5wIyXhjZCY: Failed to extract any player response; please report this issue on  https://github.",
+    "min": 0
+   },
+   {
+    "title": "All India Icon | Friends Cup 2026 | Narmadapuram | Day 5",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] T5wIyXhjZCY: Failed to extract any player response; please report this issue on  https://github.",
+    "min": 0
+   },
+   {
+    "title": "All India Icon | Friends Cup 2026 | Narmadapuram | Day 5",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] T5wIyXhjZCY: Failed to extract any player response; please report this issue on  https://github.",
+    "min": 0
+   },
+   {
+    "title": "All India Icon | Friends Cup 2026 | Narmadapuram | Day 5",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] T5wIyXhjZCY: Failed to extract any player response; please report this issue on  https://github.",
+    "min": 0
+   },
+   {
+    "title": "DAY 2 | GSPL SEASON 8 | GORAKHPUR SINDHI PREMIER LEAGUE 2026",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] Wr81UHX3D9k: Failed to extract any player response; please report this issue on  https://github.",
+    "min": 0
+   }
+  ]
+ }
+}
