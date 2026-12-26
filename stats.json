@@ -1,0 +1,93 @@
+{
+ "generated": 1798321516,
+ "generated_utc": "2026-12-26 21:45",
+ "oauth": true,
+ "channel": {
+  "id": "UCvHaGlkg3HEXaIRMack-fbQ",
+  "title": "Local Match Live",
+  "subscribers": 67,
+  "views": 23683,
+  "videos": 76
+ },
+ "last_28d": {
+  "error": 403,
+  "note": "{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project 366084356704 before or it is disabled. Enable it by visiting https://console.developers.google.com/ap"
+ },
+ "last_365d": {
+  "error": 403,
+  "note": "{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project 366084356704 before or it is disabled. Enable it by visiting https://console.developers.google.com/ap"
+ },
+ "bot": {
+  "status": "watching",
+  "units_today": 3260,
+  "relay": null,
+  "outcomes_last30": {
+   "ended": 8,
+   "interrupted": 13,
+   "failed": 2439,
+   "stopped": 2
+  },
+  "recent": [
+   {
+    "title": "🔴पालकमंत्री चषक 2026 || विकासशेठ गोगावले मित्र मंडळ, ढालकाठी",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] 4MHeCSTZL00: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookie",
+    "min": 0
+   },
+   {
+    "title": "Nagar Sevika Chasak Season 2 Underarm Circle Tournament 2026",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] 9fvE1MiODLk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookie",
+    "min": 0
+   },
+   {
+    "title": "🔴पालकमंत्री चषक 2026 || विकासशेठ गोगावले मित्र मंडळ, ढालकाठी",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] 4MHeCSTZL00: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookie",
+    "min": 0
+   },
+   {
+    "title": "Nagar Sevika Chasak Season 2 Underarm Circle Tournament 2026",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] 9fvE1MiODLk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookie",
+    "min": 0
+   },
+   {
+    "title": "🔴पालकमंत्री चषक 2026 || विकासशेठ गोगावले मित्र मंडळ, ढालकाठी",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] 4MHeCSTZL00: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookie",
+    "min": 0
+   },
+   {
+    "title": "Nagar Sevika Chasak Season 2 Underarm Circle Tournament 2026",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] 9fvE1MiODLk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookie",
+    "min": 0
+   },
+   {
+    "title": "🔴पालकमंत्री चषक 2026 || विकासशेठ गोगावले मित्र मंडळ, ढालकाठी",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] 4MHeCSTZL00: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookie",
+    "min": 0
+   },
+   {
+    "title": "Nagar Sevika Chasak Season 2 Underarm Circle Tournament 2026",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] 9fvE1MiODLk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookie",
+    "min": 0
+   },
+   {
+    "title": "🔴पालकमंत्री चषक 2026 || विकासशेठ गोगावले मित्र मंडळ, ढालकाठी",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] 4MHeCSTZL00: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookie",
+    "min": 0
+   },
+   {
+    "title": "Nagar Sevika Chasak Season 2 Underarm Circle Tournament 2026",
+    "outcome": "failed",
+    "note": "probe: ERROR: [youtube] 9fvE1MiODLk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookie",
+    "min": 0
+   }
+  ]
+ }
+}
